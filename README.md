@@ -1,5 +1,8 @@
 # Hotplate
 
+[![Latest release](https://img.shields.io/github/v/release/hrvojeBencik/hotplate)](https://github.com/hrvojeBencik/hotplate/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple) ![Swift](https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+
 Keeps your Flutter app hot. A small native macOS app that runs a Flutter project,
 hot reloads it whenever you save a `.dart` file, and shows the logs, so you can use
 any editor (Zed, Neovim, Sublime, …) without giving up hot reload. It replaces only
